@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import streamlit as st
 
-st.set_page_config(page_title='Микробиология — тест-допуск', page_icon='🧫', layout='centered')
+st.set_page_config(page_title='Микробиология — тест-допуск', page_icon='🥀', layout='centered')
 DATA = json.loads(Path(__file__).with_name('questions.json').read_text(encoding='utf-8'))
 
 st.markdown('''<style>
